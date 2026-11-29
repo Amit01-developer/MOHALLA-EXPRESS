@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+/* ─── Brand colour tokens (Tailwind v4 CSS-first config) ─────────────────── */
+@theme {
+  --color-navy: #0F172A;
+  --color-deep-green: #064E3B;
+  --color-fresh-green: #10B981;
+  --color-accent: #F59E0B;
+  --color-bg: #FFFFFF;
+  --color-bg-alt: #F9FAFB;
+  --color-text: #111827;
+  --color-muted: #6B7280;
+}
+
+/* ─── CSS custom properties (available as var(--color-*) everywhere) ─────── */
+:root {
+  --color-navy: #0F172A;
+  --color-deep-green: #064E3B;
+  --color-fresh-green: #10B981;
+  --color-accent: #F59E0B;
+  --color-bg: #FFFFFF;
+  --color-bg-alt: #F9FAFB;
+  --color-text: #111827;
+  --color-muted: #6B7280;
+}
+
+/* ─── Base resets ────────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100svh;
+}
